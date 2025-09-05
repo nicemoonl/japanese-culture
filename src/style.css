@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Sawarabi Mincho', 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Global Naive UI component background overrides */
+.n-card,
+.n-modal,
+.n-drawer,
+.n-popover,
+.n-dropdown,
+.n-select,
+.n-input,
+.n-button,
+.n-table,
+.n-layout,
+.n-layout-header,
+.n-layout-content,
+.n-layout-footer {
+  background-color: transparent;
+}
+
+/* Optional: Add subtle backdrop for better readability */
+.n-card {
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.n-modal .n-card {
+  background-color: rgba(255, 255, 255, 0.95);
+}
+
+.n-modal.n-card {  
+  border: 2px solid #6BBA6E;
+}

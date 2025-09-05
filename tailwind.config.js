@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{vue,js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#fef2f2',
+          100: '#fee2e2',
+          200: '#fecaca',
+          300: '#fca5a5',
+          400: '#f87171',
+          500: '#ef4444',
+          600: '#dc2626',
+          700: '#b91c1c',
+          800: '#991b1b',
+          900: '#7f1d1d',
+        },
+        matcha: {
+          50: '#f0f9f0',
+          100: '#dcf2dd',
+          200: '#bce5be',
+          300: '#8dd191',
+          400: '#6BBA6E',
+          500: '#4a9c4e',
+          600: '#3a7c3e',
+          700: '#316234',
+          800: '#2b4f2d',
+          900: '#254127',
+        },
+        soy: {
+          50: '#fefef9',
+          100: '#fdfdf0',
+          200: '#fcfcdc',
+          300: '#f9fbb8',
+          400: '#F6FA90',
+          500: '#f0f563',
+          600: '#e8ed3a',
+          700: '#d4d920',
+          800: '#a8ab1a',
+          900: '#8a8c1a',
+        },
+        sakura: {
+          50: '#fef7f7',
+          100: '#fdeaea',
+          200: '#fbd5d5',
+          300: '#f8b4b4',
+          400: '#f48fb1',
+          500: '#ec7c93',
+          600: '#d946a0',
+          700: '#be185d',
+          800: '#9f1239',
+          900: '#831843',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+      },
+    },
+  },
+  plugins: [],
+}

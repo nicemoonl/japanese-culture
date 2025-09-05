@@ -1,0 +1,15 @@
+<svg width="300" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f8f9fa" stroke="#e9ecef" stroke-width="2"/>
+  <rect x="20" y="30" width="260" height="340" fill="#ffffff" stroke="#dee2e6" stroke-width="1"/>
+  <text x="150" y="80" font-family="serif" font-size="16" fill="#495057" text-anchor="middle">百人一首</text>
+  <text x="150" y="120" font-family="serif" font-size="12" fill="#6c757d" text-anchor="middle">Classical Japanese Poetry</text>
+  <rect x="40" y="140" width="220" height="2" fill="#dee2e6"/>
+  <text x="60" y="170" font-family="serif" font-size="10" fill="#868e96">春過ぎて</text>
+  <text x="60" y="190" font-family="serif" font-size="10" fill="#868e96">夏来にけらし</text>
+  <text x="60" y="210" font-family="serif" font-size="10" fill="#868e96">白妙の</text>
+  <text x="60" y="230" font-family="serif" font-size="10" fill="#868e96">衣ほすてふ</text>
+  <text x="60" y="250" font-family="serif" font-size="10" fill="#868e96">天の香具山</text>
+  <rect x="40" y="270" width="220" height="1" fill="#f1f3f4"/>
+  <text x="150" y="320" font-family="sans-serif" font-size="10" fill="#adb5bd" text-anchor="middle">Poem Image Placeholder</text>
+  <text x="150" y="340" font-family="sans-serif" font-size="8" fill="#ced4da" text-anchor="middle">Place your poem card image here</text>
+</svg>
